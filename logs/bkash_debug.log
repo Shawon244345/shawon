@@ -1,0 +1,96 @@
+2026-02-19 19:37:01 - Processing refund - Array
+(
+    [amount] => 500.00
+    [paymentId] => TR0011hQeYi401771528130130
+    [trxID] => DBK9ADV0WX
+    [initiated_by] => admin
+)
+
+2026-02-19 19:37:01 - Trying token endpoint: https://tokenized.pay.bka.sh/v1.2.0-beta/tokenized/checkout/token/grant
+2026-02-19 19:37:02 - HTTP Code: 200
+2026-02-19 19:37:02 - cURL Error: None
+2026-02-19 19:37:02 - Response: {"statusCode": "9999", "statusMessage": "Invalid app key and secret combination"}
+2026-02-19 19:37:02 - Trying token endpoint: https://tokenized.pay.bka.sh/v1.2.0-beta/checkout/token/grant
+2026-02-19 19:37:02 - HTTP Code: 403
+2026-02-19 19:37:02 - cURL Error: None
+2026-02-19 19:37:02 - Response: {"message":"Missing Authentication Token"}
+
+2026-02-19 19:37:02 - Trying token endpoint: https://checkout.pay.bka.sh/v1.2.0-beta/checkout/token/grant
+2026-02-19 19:37:03 - HTTP Code: 200
+2026-02-19 19:37:03 - cURL Error: None
+2026-02-19 19:37:03 - Response: {"status": "fail", "msg": "Unknown error"}
+2026-02-19 19:37:03 - All endpoints failed, trying alternative authentication method
+2026-02-19 19:37:04 - Alternative auth - HTTP Code: 400
+2026-02-19 19:37:04 - Alternative auth - Response: {"message": "Missing required request parameters: [password, username]"}
+2026-02-19 19:37:04 - TOKEN FAILED - Full details - Array
+(
+    [app_key] => cHDSQ3vX2e...
+    [app_secret] => V1hSnG1vAs...
+    [username] => 01997473177
+    [server_ip] => 104.238.220.70
+)
+
+2026-02-19 19:38:10 - Processing refund - Array
+(
+    [amount] => 500.00
+    [paymentId] => TR0011hQeYi401771528130130
+    [trxID] => DBK9ADV0WX
+    [initiated_by] => admin
+)
+
+2026-02-19 19:38:10 - Trying token endpoint: https://tokenized.pay.bka.sh/v1.2.0-beta/tokenized/checkout/token/grant
+2026-02-19 19:38:11 - HTTP Code: 200
+2026-02-19 19:38:11 - cURL Error: None
+2026-02-19 19:38:11 - Response: {"statusCode": "9999", "statusMessage": "Invalid app key and secret combination"}
+2026-02-19 19:38:11 - Trying token endpoint: https://tokenized.pay.bka.sh/v1.2.0-beta/checkout/token/grant
+2026-02-19 19:38:11 - HTTP Code: 403
+2026-02-19 19:38:11 - cURL Error: None
+2026-02-19 19:38:11 - Response: {"message":"Missing Authentication Token"}
+
+2026-02-19 19:38:11 - Trying token endpoint: https://checkout.pay.bka.sh/v1.2.0-beta/checkout/token/grant
+2026-02-19 19:38:12 - HTTP Code: 200
+2026-02-19 19:38:12 - cURL Error: None
+2026-02-19 19:38:12 - Response: {"status": "fail", "msg": "Unknown error"}
+2026-02-19 19:38:12 - All endpoints failed, trying alternative authentication method
+2026-02-19 19:38:13 - Alternative auth - HTTP Code: 400
+2026-02-19 19:38:13 - Alternative auth - Response: {"message": "Missing required request parameters: [password, username]"}
+2026-02-19 19:38:13 - TOKEN FAILED - Full details - Array
+(
+    [app_key] => cHDSQ3vX2e...
+    [app_secret] => V1hSnG1vAs...
+    [username] => 01997473177
+    [server_ip] => 104.238.220.70
+)
+
+2026-02-19 19:46:54 - Processing refund - Array
+(
+    [amount] => 500.00
+    [paymentId] => TR0011hQeYi401771528130130
+    [trxID] => DBK9ADV0WX
+    [initiated_by] => admin
+)
+
+2026-02-19 19:46:54 - Trying token endpoint: https://tokenized.pay.bka.sh/v1.2.0-beta/tokenized/checkout/token/grant
+2026-02-19 19:46:55 - HTTP Code: 200
+2026-02-19 19:46:55 - cURL Error: None
+2026-02-19 19:46:55 - Response: {"statusCode": "9999", "statusMessage": "Invalid app key and secret combination"}
+2026-02-19 19:46:55 - Trying token endpoint: https://tokenized.pay.bka.sh/v1.2.0-beta/checkout/token/grant
+2026-02-19 19:46:55 - HTTP Code: 403
+2026-02-19 19:46:55 - cURL Error: None
+2026-02-19 19:46:55 - Response: {"message":"Missing Authentication Token"}
+
+2026-02-19 19:46:55 - Trying token endpoint: https://checkout.pay.bka.sh/v1.2.0-beta/checkout/token/grant
+2026-02-19 19:46:56 - HTTP Code: 200
+2026-02-19 19:46:56 - cURL Error: None
+2026-02-19 19:46:56 - Response: {"status": "fail", "msg": "Unknown error"}
+2026-02-19 19:46:56 - All endpoints failed, trying alternative authentication method
+2026-02-19 19:46:57 - Alternative auth - HTTP Code: 400
+2026-02-19 19:46:57 - Alternative auth - Response: {"message": "Missing required request parameters: [password, username]"}
+2026-02-19 19:46:57 - TOKEN FAILED - Full details - Array
+(
+    [app_key] => cHDSQ3vX2e...
+    [app_secret] => V1hSnG1vAs...
+    [username] => 01997473177
+    [server_ip] => 104.238.220.70
+)
+

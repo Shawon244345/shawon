@@ -1,0 +1,49 @@
+[17-Feb-2026 12:38:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'DBH47QZY7A' for key 'refund_id' in /home/damalbdc/app.egoluck.com/bkash/admin/refund.php:187
+Stack trace:
+#0 /home/damalbdc/app.egoluck.com/bkash/admin/refund.php(187): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/damalbdc/app.egoluck.com/bkash/admin/refund.php on line 187
+[17-Feb-2026 12:39:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'DBH47QZY7A' for key 'refund_id' in /home/damalbdc/app.egoluck.com/bkash/admin/refund.php:187
+Stack trace:
+#0 /home/damalbdc/app.egoluck.com/bkash/admin/refund.php(187): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/damalbdc/app.egoluck.com/bkash/admin/refund.php on line 187
+[28-Feb-2026 19:15:11 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:11 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:11 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:11 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:11 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:11 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:11 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:11 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:20 UTC] Search log error: Unknown column 'status_code' in 'INSERT INTO'
+[28-Feb-2026 19:15:20 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:20 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:20 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:20 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:20 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:20 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:20 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:20 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:33 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:33 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:33 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:33 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:33 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:33 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:33 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:33 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:36 UTC] Search log error: Unknown column 'status_code' in 'INSERT INTO'
+[28-Feb-2026 19:15:36 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:36 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:36 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:36 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:36 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:36 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:15:36 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 331
+[28-Feb-2026 19:15:36 UTC] PHP Warning:  Undefined array key "status_code" in /home/damalbdc/app.egoluck.com/bkash/admin/search_transaction.php on line 332
+[28-Feb-2026 19:20:37 UTC] Search log error: Unknown column 'status_code' in 'INSERT INTO'
+[28-Feb-2026 19:20:45 UTC] Search log error: Unknown column 'status_code' in 'INSERT INTO'
+[28-Feb-2026 19:20:51 UTC] Search log error: Unknown column 'status_code' in 'INSERT INTO'
+[01-Mar-2026 02:08:35 UTC] Search log error: Unknown column 'status_code' in 'INSERT INTO'
+[01-Mar-2026 15:45:55 UTC] Search log error: Unknown column 'status_code' in 'INSERT INTO'

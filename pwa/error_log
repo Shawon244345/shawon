@@ -1,0 +1,40 @@
+[09-Dec-2025 07:31:48 UTC] PHP Warning:  require_once(config/init.php): Failed to open stream: No such file or directory in /home/damalbdc/app.egoluck.com/pwa/index.php on line 2
+[09-Dec-2025 07:31:48 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/init.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/damalbdc/app.egoluck.com/pwa/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/damalbdc/app.egoluck.com/pwa/index.php on line 2
+[09-Dec-2025 07:31:50 UTC] PHP Warning:  require_once(config/init.php): Failed to open stream: No such file or directory in /home/damalbdc/app.egoluck.com/pwa/index.php on line 2
+[09-Dec-2025 07:31:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/init.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/damalbdc/app.egoluck.com/pwa/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/damalbdc/app.egoluck.com/pwa/index.php on line 2
+[09-Dec-2025 07:31:51 UTC] PHP Warning:  require_once(config/init.php): Failed to open stream: No such file or directory in /home/damalbdc/app.egoluck.com/pwa/index.php on line 2
+[09-Dec-2025 07:31:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/init.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/damalbdc/app.egoluck.com/pwa/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/damalbdc/app.egoluck.com/pwa/index.php on line 2
+[21-Dec-2025 14:09:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'theme_color' in 'SELECT' in /home/damalbdc/app.egoluck.com/pwa/index.php:5
+Stack trace:
+#0 /home/damalbdc/app.egoluck.com/pwa/index.php(5): mysqli->query()
+#1 {main}
+  thrown in /home/damalbdc/app.egoluck.com/pwa/index.php on line 5
+[21-Dec-2025 14:09:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'theme_color' in 'SELECT' in /home/damalbdc/app.egoluck.com/pwa/index.php:5
+Stack trace:
+#0 /home/damalbdc/app.egoluck.com/pwa/index.php(5): mysqli->query()
+#1 {main}
+  thrown in /home/damalbdc/app.egoluck.com/pwa/index.php on line 5
+[21-Dec-2025 14:09:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'theme_color' in 'SELECT' in /home/damalbdc/app.egoluck.com/pwa/index.php:5
+Stack trace:
+#0 /home/damalbdc/app.egoluck.com/pwa/index.php(5): mysqli->query()
+#1 {main}
+  thrown in /home/damalbdc/app.egoluck.com/pwa/index.php on line 5
+[21-Dec-2025 14:12:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'theme_color' in 'SELECT' in /home/damalbdc/app.egoluck.com/pwa/index.php:5
+Stack trace:
+#0 /home/damalbdc/app.egoluck.com/pwa/index.php(5): mysqli->query()
+#1 {main}
+  thrown in /home/damalbdc/app.egoluck.com/pwa/index.php on line 5
+[21-Dec-2025 14:12:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'theme_color' in 'SELECT' in /home/damalbdc/app.egoluck.com/pwa/index.php:5
+Stack trace:
+#0 /home/damalbdc/app.egoluck.com/pwa/index.php(5): mysqli->query()
+#1 {main}
+  thrown in /home/damalbdc/app.egoluck.com/pwa/index.php on line 5
